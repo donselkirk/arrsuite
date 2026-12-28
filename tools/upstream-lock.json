@@ -62,48 +62,48 @@
       "install": {
         "repository": "community-scripts/ProxmoxVE",
         "path": "install/sonarr-install.sh",
-        "blob": "15d1a7af9ec529e63f63a2e728dda1c05a423bf7"
+        "blob": "86dede0213eb2405282d87ee0853305073ddf1a0"
       },
       "update": {
         "repository": "community-scripts/ProxmoxVE",
         "path": "ct/sonarr.sh",
-        "blob": "8642a398a86218878cf9423dc811d80dbf43c1b0"
+        "blob": "7e066ddcc48153299fe2f9b35d7c9329c943bef6"
       }
     },
     "radarr": {
       "install": {
         "repository": "community-scripts/ProxmoxVE",
         "path": "install/radarr-install.sh",
-        "blob": "d51f8ec03f8fa9db1b4931f2c68170ebc7f865ea"
+        "blob": "834caa9b1da12050d49ca19d728b76ffba2266e5"
       },
       "update": {
         "repository": "community-scripts/ProxmoxVE",
         "path": "ct/radarr.sh",
-        "blob": "2521e4ba02459fd1dc9c755bb6cbed78d813c2ec"
+        "blob": "ffc8d21d64cda70d8fbede4658a572d469c87a34"
       }
     },
     "lidarr": {
       "install": {
         "repository": "community-scripts/ProxmoxVE",
         "path": "install/lidarr-install.sh",
-        "blob": "83bc66ac1ed94d6afb9dbf7ead3639b4b6f438c0"
+        "blob": "83f2c710442e9cc49859152a3d67b1dadd78f92c"
       },
       "update": {
         "repository": "community-scripts/ProxmoxVE",
         "path": "ct/lidarr.sh",
-        "blob": "f8e8c17f46a8815e41adb8fc8199330f44fd352f"
+        "blob": "7e7d248f06914bad4ade720301cb9b617755da39"
       }
     },
     "prowlarr": {
       "install": {
         "repository": "community-scripts/ProxmoxVE",
         "path": "install/prowlarr-install.sh",
-        "blob": "1f6fbf98b30e6c70458a171949e4e309cbd7197f"
+        "blob": "fc53079766f499b6c3f8472937ef510dd3f5052b"
       },
       "update": {
         "repository": "community-scripts/ProxmoxVE",
         "path": "ct/prowlarr.sh",
-        "blob": "c6edf593010b692b01ecd5e1250a137b3d7f5818"
+        "blob": "52ae4bf37365fad2ec248d67422ada7886f4d5a8"
       }
     },
     "byparr": {
@@ -122,12 +122,12 @@
       "install": {
         "repository": "community-scripts/ProxmoxVE",
         "path": "install/flaresolverr-install.sh",
-        "blob": "6892d1bf63c54d96123335bf226edb010da0fa61"
+        "blob": "f3eec3049adc942e7eeb2a14c17112497fdfb355"
       },
       "update": {
         "repository": "community-scripts/ProxmoxVE",
         "path": "ct/flaresolverr.sh",
-        "blob": "9ee2c1f6401199130cf7ec57dcebd997d4b284a0"
+        "blob": "bdeae0562d44d33e2b9e8178eace44442d4a31dd"
       }
     },
     "seerr": {
@@ -146,12 +146,12 @@
       "install": {
         "repository": "community-scripts/ProxmoxVE",
         "path": "install/bazarr-install.sh",
-        "blob": "259a553e36850037d1522694b84476a4f3c1602b"
+        "blob": "b412167ec730f8bbc40d16f7cf744caef8b6bbe2"
       },
       "update": {
         "repository": "community-scripts/ProxmoxVE",
         "path": "ct/bazarr.sh",
-        "blob": "3a51b5d16a64e2a9513b4f116da997a008a81bc8"
+        "blob": "7ac5e99636af7954c9e2bec254e0b6aadac96862"
       }
     },
     "cleanuparr": {
